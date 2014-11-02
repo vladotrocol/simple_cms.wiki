@@ -16,3 +16,17 @@
 * In CMD now run `ruby dk.rb install`
 * To check the installation run the following command: `gem install json --platform=ruby` next run `ruby -rubygems -e "require 'json'; puts JSON.load('[42]').inspect"`to confirm.
 * If you run in any trouble check the dev-kit documentation [here](ruby -rubygems -e "require 'json'; puts JSON.load('[42]').inspect")
+
+## MYSQL
+
+* Download the MYSQL Community Server 5.6 MSI Installer from [here](http://dev.mysql.com/downloads/mysql/)
+* Make sure you install all dependencies euther automatically (such as Visual Studio 10) or manually (Python3.4)
+* Don't forget to add a password to your database
+
+## MYSQL2 GEM
+
+* This gem connects Ruby (therefore rails) to MYSQL
+* To install it you first need the x86 mysql server and the x86 ruby installed.
+* Now in CMD try running gem install mysql2
+* You will probably geet a vague error message then try copying the `libmysql.dll` from `MySQL\MySQL Server 5.6\lib` to 'Ruby21\bin` and run the install command again
+* If you keep getting the error try changing the install command to something similar to this: `gem install mysql2 -- '--with-mysql-lib="C:\Program Files (x86)\MySQL\MySQL Server 5.6\lib" --with-mysql-include="C:\Program Files (x86)\MySQL\MySQL Server 5.6\include" --with-mysql-dir="C:\Program Files (x86)\MySQL\MySQL Server 5.6\"'` and make sure you don't forget the `'` at the end

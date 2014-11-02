@@ -2,13 +2,13 @@
 
 ## Ruby
 
-* I got ruby 2.14(x86) from [here](http://rubyinstaller.org/downloads/).
+* I got `Ruby 2.14(x86)` from [here](http://rubyinstaller.org/downloads/).
 * **IMPORTANT** get the 32-bit version even if you have a 64-bit system, otherwise it is more difficult to get all components working together.
 * Make sure all the following components are also x86
 
 ## Ruby Development Kit
 
-* I got DevKit-mingw64-32-4.7.2-20130224-1151-sfx.exe for 32 bits only from [here](http://rubyinstaller.org/downloads/)
+* I got `DevKit-mingw64-32-4.7.2-20130224-1151-sfx.exe` for 32 bits only from [here](http://rubyinstaller.org/downloads/)
 * Extract to C:\DevKit
 * Open CMD and navigate to c:\Devkit
 * Run `ruby dk.rb init` to initialize and generate `config.yml`

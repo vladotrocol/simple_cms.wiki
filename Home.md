@@ -28,5 +28,5 @@
 * This gem connects Ruby (therefore rails) to MYSQL
 * To install it you first need the x86 mysql server and the x86 ruby installed.
 * Now in CMD try running `gem install mysql2`
-* You will probably geet a vague error message then try copying the `libmysql.dll` from `MySQL\MySQL Server 5.6\lib` to 'Ruby21\bin` and run the install command again
+* You will probably get a vague error message then try copying the `libmysql.dll` file from `MySQL\MySQL Server 5.6\lib` to 'Ruby21\bin` and run the install command again
 * If you keep getting the error try changing the install command to something similar to this: `gem install mysql2 -- '--with-mysql-lib="C:\Program Files (x86)\MySQL\MySQL Server 5.6\lib" --with-mysql-include="C:\Program Files (x86)\MySQL\MySQL Server 5.6\include" --with-mysql-dir="C:\Program Files (x86)\MySQL\MySQL Server 5.6\"'` and make sure you don't forget the `'` at the end

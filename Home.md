@@ -43,5 +43,7 @@
 
 ## Creating and running an app successfully
 
+* Generate a new rails application by navigating to your desired folder and running `rails new app_name -d mysql` which says generate an new rails app called `app_name` using the `mysql` database instead of the default `sqlite`
+* Once the app file structure is created open the `database.yml` and specify the database username and passowrd in the configuration
 
 

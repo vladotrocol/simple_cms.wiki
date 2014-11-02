@@ -45,5 +45,22 @@
 
 * Generate a new rails application by navigating to your desired folder and running `rails new app_name -d mysql` which says generate an new rails app called `app_name` using the `mysql` database instead of the default `sqlite`
 * Once the app file structure is created open the `database.yml` and specify the database username and passowrd in the configuration
+* The next step is to either comment out the current database in the `database.yml` file or create the actual database in the `mysql console`
+* To access the `mysql console` go to command promt and run the command `mysql -u root -p` then type your password
+* To create the database run `CREATE DATABASE app_name_development;` in the `mysql console`
+* Once the database is created you can access your app by quitting the `mysql console` by typing `exit`, navigating to your rails app folder and running `rails start` command. 
+* Once the server started go to your internet browser and navigate to `localhost:3000` 
+
+## Creating a git repository with the rails app files
+
+* Go to [github website](www.github.com) and create a new repository on your account.
+* Copy the `HTTPS` link which should look like this: `https://github.com/username/repository_name.git`
+* Open `Git Bash` (`Git Sshell`) and navigate to your rails app
+* Run `git init` to initialize the repository
+* Run `git add .` to add your files to the current commit
+* Run `git commit -m "commit description here" to commit the changes
+* Rails generates a `git.ignore` file for you
+* Add a remote repository using the command `git remote add origin https://github.com/username/repository_name.git`
+* Then push to the remote `git push origin master`
 
 

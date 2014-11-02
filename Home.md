@@ -1,4 +1,4 @@
-# Guide to getting a rails app working properly on windows 7
+# Guide to getting a rails app working properly on windows 7 with mysql and git
 
 ## Ruby
 
@@ -30,3 +30,18 @@
 * Now in CMD try running `gem install mysql2`
 * You will probably get a vague error message then try copying the `libmysql.dll` file from `MySQL\MySQL Server 5.6\lib` to 'Ruby21\bin` and run the install command again
 * If you keep getting the error try changing the install command to something similar to this: `gem install mysql2 -- '--with-mysql-lib="C:\Program Files (x86)\MySQL\MySQL Server 5.6\lib" --with-mysql-include="C:\Program Files (x86)\MySQL\MySQL Server 5.6\include" --with-mysql-dir="C:\Program Files (x86)\MySQL\MySQL Server 5.6\"'` and make sure you don't forget the `'` at the end
+
+## Rails Gem
+
+* Install rails using `gem install rails --no-ri -- no-rdoc`
+* The latter options request the documentation not to be installed on the local machine (it is also available online)
+
+## Install Git and Github app
+
+* Download, install and configure using your github account details the github app from [here](https://windows.github.com/)
+* I also recommend you change the default command line tool from Powershell to Git Bash. 
+
+## Creating and running an app successfully
+
+
+

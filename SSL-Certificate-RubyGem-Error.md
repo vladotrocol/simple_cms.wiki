@@ -1,3 +1,5 @@
+Source: https://gist.github.com/luislavena/f064211759ee0f806c88
+
 # SSL upgrades on rubygems.org and RubyInstaller versions
 
 **UPDATE 2014-12-21**: RubyGems 1.8.30, 2.0.15 and 2.2.3 have been released.

@@ -5,6 +5,7 @@
 * I got `Ruby 2.14(x86)` from [here](http://rubyinstaller.org/downloads/).
 * **IMPORTANT** get the 32-bit version even if you have a 64-bit system, otherwise it is more difficult to get all components working together.
 * Make sure all the following components are also x86
+* Also check all boxes to add Ruby to PATH, install TDK support and associate any existing ruby files to ruby.
 
 ## Ruby Development Kit
 

@@ -17,6 +17,7 @@
 * In CMD now run `ruby dk.rb install`
 * To check the installation run the following command: `gem install json --platform=ruby` next run `ruby -rubygems -e "require 'json'; puts JSON.load('[42]').inspect"`to confirm.
 * If you run in any trouble check the dev-kit documentation [here](ruby -rubygems -e "require 'json'; puts JSON.load('[42]').inspect")
+* If you run into an ssl error when trying to install gem read [this](https://gist.github.com/luislavena/f064211759ee0f806c88)
 
 ## MYSQL
 

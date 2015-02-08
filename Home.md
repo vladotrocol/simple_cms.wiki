@@ -20,7 +20,7 @@
 ## MYSQL
 
 * Download the MYSQL Community Server 5.6 MSI Installer from [here](http://dev.mysql.com/downloads/mysql/)
-* Make sure you install all dependencies euther automatically (such as Visual Studio 10) or manually (Python3.4)
+* Make sure you install all dependencies either automatically (such as Visual Studio 10) or manually (Python3.4 from [here](https://www.python.org/downloads/))
 * Don't forget to add a password to your database
 
 ## MYSQL2 GEM

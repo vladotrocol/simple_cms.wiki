@@ -32,7 +32,7 @@
 * To install it you first need the x86 mysql server and the x86 ruby installed.
 * Now in CMD try running `gem install mysql2`
 * You will probably get a vague error message then try copying the `libmysql.dll` file from `MySQL\MySQL Server 5.6\lib` to `Ruby21\bin` and run the install command again
-* If you keep getting the error try changing the install command to something similar to this: `gem install mysql2 -- '--with-mysql-lib="C:\Program Files (x86)\MySQL\MySQL Server 5.6\lib" --with-mysql-include="C:\Program Files (x86)\MySQL\MySQL Server 5.6\include" --with-mysql-dir="C:\Program Files (x86)\MySQL\MySQL Server 5.6\"'` and make sure you don't forget the `'` at the end
+* If you keep getting the error try changing the install command to something similar to this: `gem install mysql2 -- '--with-mysql-lib="C:/Program Files (x86)/MySQL/MySQL Server 5.6/lib" --with-mysql-include="C:/Program Files (x86)/MySQL/MySQL Server 5.6/include" --with-mysql-dir="C:/Program Files (x86)/MySQL/MySQL Server 5.6/"'` and make sure you don't forget the `'` at the end and make sure you use `/` instead of `\`
 
 ## Rails Gem
 
@@ -65,4 +65,3 @@
 * Rails generates a `git.ignore` file for you
 * Add a remote repository using the command `git remote add origin https://github.com/username/repository_name.git`
 * Then push to the remote `git push origin master`
-

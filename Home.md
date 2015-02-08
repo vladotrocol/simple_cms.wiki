@@ -61,7 +61,7 @@
 * Open `Git Bash` (`Git Sshell`) and navigate to your rails app
 * Run `git init` to initialize the repository
 * Run `git add .` to add your files to the current commit
-* Run `git commit -m "commit description here" to commit the changes
+* Run `git commit -m "commit description here"` to commit the changes
 * Rails generates a `git.ignore` file for you
 * Add a remote repository using the command `git remote add origin https://github.com/username/repository_name.git`
 * Then push to the remote `git push origin master`

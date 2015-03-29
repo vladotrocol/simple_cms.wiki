@@ -35,6 +35,8 @@
 * If you keep getting the error try changing the install command to something similar to this: `gem install mysql2 -- '--with-mysql-lib="C:/Program Files (x86)/MySQL/MySQL Server 5.6/lib" --with-mysql-include="C:/Program Files (x86)/MySQL/MySQL Server 5.6/include" --with-mysql-dir="C:/Program Files (x86)/MySQL/MySQL Server 5.6/"'` and make sure you don't forget the `'` at the end and make sure you use `/` instead of `\`
 
 or.. http://dev.mysql.com/downloads/connector/c/
+or http://stackoverflow.com/questions/19014117/ruby-mysql2-gem-installation-on-windows-7
+
 ## Rails Gem
 
 * Install rails using `gem install rails --no-ri -- no-rdoc`
